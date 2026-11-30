@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JP Payments Consulting | Certificación L3, EMV e ISO 8583</title>
+  <meta name="description" content="Consultoría en medios de pago y adquirencia: certificación L3 de terminales POS, EMV, ISO 8583 e integración de APIs.">
+  <meta property="og:title" content="JP Payments Consulting">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#inicio" class="brand"><img src="logo.svg" alt="" width="36" height="36"><span>JP Payments Consulting</span></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav id="menu">
+      <a href="#modalidades" data-i18n="n_mod">Modalidades</a>
+      <a href="#servicios" data-i18n="n_serv">Servicios</a>
+      <a href="#terminales" data-i18n="n_term">Terminales</a>
+      <a href="#experiencia" data-i18n="n_exp">Experiencia</a>
+      <a href="#tecnologias" data-i18n="n_tech">Tecnologías</a>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a href="#contacto" class="btn btn-small" data-i18n="n_cont">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow" data-i18n="eyebrow">Medios de pago · Adquirencia · Integración</p>
+          <h1><span data-i18n="h1a">Certificaciones L3, EMV e ISO 8583</span> <span class="grad" data-i18n="h1b">sin fricción</span></h1>
+          <p class="lead" data-i18n="lead">Soy Jesús Pérez, consultor y analista senior de integración con más de 5 años en el sector financiero. Ayudo a procesadores, adquirentes y fabricantes a certificar terminales POS y homologar integraciones con las marcas, en cualquier país.</p>
+          <div class="cta">
+            <a href="#contacto" class="btn" data-i18n="cta1">Contactame</a>
+            <a href="https://www.linkedin.com/in/jesus-perez-vargas" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+          </div>
+        </div>
+        <div class="card code" aria-hidden="true">
+          <div class="dots"><i></i><i></i><i></i></div>
+<pre>MTI 0200  Authorization Request
+ F002  PAN ............ ****1234
+ F003  Processing code  000000
+ F004  Amount .......... 000000015000
+ F022  POS entry mode .. 051  (chip)
+ F055  EMV data (TLV) .. 9F26 9F27 9F10 ...
+→ MTI 0210  F039 = <b>00</b>  Approved</pre>
+        </div>
+      </div>
+      <div class="container stats">
+        <div><strong>5+</strong><span data-i18n="s1">años en medios de pago</span></div>
+        <div><strong>4</strong><span data-i18n="s2">marcas certificadas (Visa, Mastercard, Amex, Cabal)</span></div>
+        <div><strong>15</strong><span data-i18n="s3">modelos de POS certificados</span></div>
+        <div><strong>CP + eCom</strong><span data-i18n="s4">tarjeta presente y comercio electrónico</span></div>
+      </div>
+    </section>
+
+    <section id="modalidades" class="container section">
+      <h2 data-i18n="mod_t">Modalidades de trabajo</h2>
+      <p class="sub" data-i18n="mod_sub">Elegí el formato que mejor se ajuste a tu necesidad.</p>
+      <div class="grid two">
+        <article class="card featured">
+          <h3 data-i18n="m1t">Consultoría por hora</h3>
+          <p data-i18n="m1">Resolución de dudas puntuales, análisis de rechazos, revisión de especificaciones ISO 8583 y EMV, y acompañamiento a tu equipo técnico cuando lo necesites.</p>
+        </article>
+        <article class="card featured">
+          <h3 data-i18n="m2t">Proyectos de certificación POS completos</h3>
+          <p data-i18n="m2">Gestión de punta a punta de la certificación de un terminal para cualquier país: relevamiento de requisitos de marca, preparación, ejecución de pruebas, seguimiento de incidencias y cierre.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="servicios" class="section alt">
+      <div class="container">
+        <h2 data-i18n="serv_t">Servicios</h2>
+        <p class="sub" data-i18n="serv_sub">Acompañamiento técnico desde el análisis hasta el pase a producción.</p>
+        <div class="grid">
+          <article class="card"><h3 data-i18n="c1t">Certificación L3</h3><p data-i18n="c1">Preparación, ejecución y seguimiento de la certificación Nivel 3 de terminales POS con Visa, Mastercard, American Express y Cabal.</p></article>
+          <article class="card"><h3 data-i18n="c2t">EMV</h3><p data-i18n="c2">Análisis de flujos EMV, validación de datos TLV, criptogramas y parámetros para cumplir los estándares de cada marca.</p></article>
+          <article class="card"><h3 data-i18n="c3t">Mensajería ISO 8583</h3><p data-i18n="c3">Especificaciones, análisis de campos y bitmaps, diagnóstico de rechazos y soporte de integración con el switch.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="terminales" class="container section">
+      <h2 data-i18n="term_t">Terminales certificadas</h2>
+      <p class="sub" data-i18n="term_sub">Modelos de POS que certifiqué.</p>
+      <div class="tags">
+        <span>WPOSS WPOS-3</span><span>Newland ME30S</span><span>Urovo i9100</span><span>Sunmi P2</span><span>Sunmi P3</span>
+        <span>D-Spread QPOS-Mini</span><span>Ingenico AXIUM DX8000</span><span>Topwise T3</span><span>Urovo i2000</span>
+        <span>BBPOS WisePad 2</span><span>Sunyard i80</span><span>Positivo L400</span><span>Positivo L100</span>
+        <span>Wiseasy P5</span><span>Urovo i5300L</span>
+      </div>
+      <p class="note" data-i18n="term_note">¿Tu terminal no está en la lista? Consultame igual: el proceso de certificación se adapta a cada equipo.</p>
+    </section>
+
+    <section id="experiencia" class="section alt">
+      <div class="container">
+        <h2 data-i18n="exp_t">Experiencia</h2>
+        <div class="timeline">
+          <article class="card">
+            <span class="date" data-i18n="e1d">2022 – Actualidad</span>
+            <h3 data-i18n="e1t">Analista Senior de Integración · Procesadora de pagos</h3>
+            <ul>
+              <li data-i18n="e1a">Análisis técnico-funcional de integración de soluciones internas y de clientes, cumpliendo calidad y plazos.</li>
+              <li data-i18n="e1b">Soporte de mensajería ISO 8583 y APIs para transacciones ecommerce y tarjeta presente.</li>
+              <li data-i18n="e1c">Certificación Nivel 3 de terminales POS con Visa, Mastercard, American Express y Cabal.</li>
+              <li data-i18n="e1d2">Pruebas manuales y automatizadas, homologaciones y validaciones funcionales previas a producción.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <span class="date">2021 – 2022</span>
+            <h3 data-i18n="e2t">Analista de Integración · Medios de pago</h3>
+            <ul>
+              <li data-i18n="e2a">Análisis funcional y soporte técnico de integraciones en entornos productivos y pre-productivos.</li>
+              <li data-i18n="e2b">Ejecución y seguimiento de pruebas, con resolución de incidencias.</li>
+              <li data-i18n="e2c">Validación de requerimientos mínimos y flujos transaccionales.</li>
+              <li data-i18n="e2d">Participación en despliegues de nuevas funcionalidades y tecnologías de pago.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tecnologias" class="container section">
+      <h2 data-i18n="tech_t">Tecnologías</h2>
+      <div class="tags">
+        <span>EMV</span><span>ISO 8583</span><span>REST</span><span>Swagger / OpenAPI</span><span>JSON</span><span>XML</span>
+        <span>Postman</span><span>Newman</span><span>Selenium</span><span>JMeter</span>
+        <span>Splunk</span><span>Grafana</span>
+        <span>Python</span><span>JavaScript</span><span>Bash</span>
+        <span>SQL</span><span>Pandas</span><span>NumPy</span><span>Tableau</span>
+        <span>AWS: CloudWatch</span><span>IAM</span><span>EC2</span><span>Lambda</span><span>S3</span><span>SQS</span>
+        <span>Git / GitLab</span><span>Linux (CentOS)</span>
+      </div>
+    </section>
+
+    <section id="contacto" class="container section contact">
+      <h2 data-i18n="ct_t">Hablemos de tu proyecto</h2>
+      <p class="sub" data-i18n="ct_sub">Contame qué necesitás certificar o integrar y te respondo a la brevedad.</p>
+      <div class="cta center">
+        <a href="mailto:jesuseduardoperezvargas@gmail.com" class="btn" data-i18n="ct_mail">Escribime por mail</a>
+        <a href="https://www.linkedin.com/in/jesus-perez-vargas" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+      </div>
+      <form id="form" class="card form">
+        <label><span data-i18n="f_name">Nombre</span><input name="nombre" required></label>
+        <label><span data-i18n="f_email">Email</span><input name="email" type="email" required></label>
+        <label><span data-i18n="f_msg">Mensaje</span><textarea name="mensaje" rows="4" required></textarea></label>
+        <button class="btn" type="submit" data-i18n="f_send">Enviar por mail</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> JP Payments Consulting · Buenos Aires, Argentina</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
